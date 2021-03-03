@@ -2,5 +2,5 @@
 
 Here, you can find documentation for our website's structure and style. 
 
-* Design Document
-* Style Guide
+- [Design Document](./Design-Document)
+- [Style Guide](./Style-Guide)
