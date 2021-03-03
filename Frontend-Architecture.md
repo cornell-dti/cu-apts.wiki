@@ -1,6 +1,6 @@
 Overview 
 - 
-The frontend is supported by React, and the architecture can be visualized as such: 
+The frontend is supported by React and Typescript. The architecture can be visualized as such: 
 
 ```
 src
