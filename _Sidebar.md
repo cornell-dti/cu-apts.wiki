@@ -6,6 +6,6 @@
     - [FAQ](./FAQ)
     - [FAQHelp](./FAQHelp)
     - [Home](./Home-Component)
-    - [Reviews](./Reviews)
+    - [Review](./Review)
     - [utils](.utils)
 - [Style Guide](./Style-Guide)
