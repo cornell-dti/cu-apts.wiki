@@ -27,14 +27,16 @@ src
      |       --- Home
      |      |     |
      |      |      --- NavBar
+     |      |     |
+     |      |      --- SectionDivider
+     |      |     |
+     |      |      --- ApartmentCard
      |      |
-     |       --- Reviews
+     |       --- Review
      |      |     |
-     |      |      --- InfoFeatures
+     |      |      --- Rating
      |      |     |
-     |      |      --- Features
-     |      |     |
-     |      |      --- Info
+     |      |      --- Review
      |      |
      |       --- utils
      |            |
@@ -61,5 +63,5 @@ Components are organized in the following folders inside [`src/components`](../t
 - [`FAQ`](./FAQ): holds all components associated with an FAQ on the FAQ page. 
 - [`FAQHelp`](./FAQHelp): holds all components associated with the help section on the FAQ page.
 - [`Home`](./Home-Component): holds all components associated with the home page.
-- [`Reviews`](./Reviews): holds all components associated with landlord/building reviews.
+- [`Review`](./Review): holds all components associated with landlord/building reviews.
 - [`utils`](.utils): holds all components shared between multiple pages, e.g. progress spinner, search bar.
