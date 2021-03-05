@@ -18,7 +18,7 @@ FAQ
 
 #### `CollapsibleQuestion`
 - Takes a question and answer as props. 
-- Renders a collapsible card for one FAQ question. 
+- Renders a collapsible card for one FAQ question. The card displays `question` when closed and can be opened/collapsed by toggling the icon on the left side. 
 - Uses the `Collapse` transition supported by `react-bootstrap`. 
 ```
 type Props = {
@@ -29,7 +29,7 @@ type Props = {
 
 #### `CollapsibleHeader`
 - Takes a header name and array of FAQs as props. 
-- Renders a collapsible card containing a list of `CollapsibleQuestion` components representing the FAQs. 
+- Renders a collapsible card containing a list of `CollapsibleQuestion` components representing the FAQs. The card displays `headerName` as the title of the FAQ section and can be opened/collapsed to show the FAQs by toggling the icon on the left side. 
 - Uses the `Collapse` transition supported by `react-bootstrap`. 
 ```
 type Props = {
