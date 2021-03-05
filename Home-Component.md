@@ -9,14 +9,13 @@ Overview
 #### `ApartmentCard`
 - Takes in info about the corresponding apartment as props. 
 - Renders a card displaying a picture of the apartment and its location, company, rent, number of bedrooms/bathrooms, and number of reviews. 
-- Responsive sizing supported by `material-ui`'s grid layout, so a row of `ApartmentCard` components will automatically resize based on screen width. 
+- Responsive sizing is supported by `material-ui`'s grid layout, so a row of `ApartmentCard` components will automatically resize based on screen width. 
 ```
 type Props = {
   address: string;
   company: string;
   bedsAndBaths: string;
   price: string;
-  topReviewDisplay: string;
   numReviews: string;
 };
 ```
