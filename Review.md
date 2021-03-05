@@ -2,7 +2,12 @@ Overview
 - 
 `src/components/Review`: holds all components associated with landlord/building reviews.
 
-### Component Hierarchy
+## Component Hierarchy
+```
+Review   
+     |
+      --- Rating
+```
 #### `Rating`
 - Takes in a rating as a prop.
 - Renders a horizontal list of five heart icons with `rating` corresponding to the number of filled hearts. All remaining hearts are left unfilled. 
