@@ -15,7 +15,7 @@ LeaveReview
 
 ### `Toast`
 - Takes a boolean for whether the toast is open, a color for the severity of the alert, a message, and a time to automatically hide the toast as props.
-- Renders a toast with the supplied `message`, with the color specified by the `severity` prop. The toast is automatically hidden based on the  `time` prop, and it is viewable based on the passed in prop `open`.
+- Renders a toast with the supplied `message`, and with the color specified by the `severity` prop. The toast is automatically hidden based on the  `time` prop, and it is viewable based on the passed in prop `open`.
 ```
 type Props = {
   isOpen: boolean;
