@@ -1,5 +1,5 @@
 Overview
-_
+-
 `src/components/ApartmentCard`: holds all components associated with the apartment cards that are displayed on the home page.
 
 ## Component Hierarchy
