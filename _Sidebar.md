@@ -9,6 +9,7 @@
     - [Home](./Home-Component)
     - [Landlord](./Landlord)
     - [LeaveReview](./LeaveReview)
+    - [PhotoCarousel](./PhotoCarousel)
     - [Review](./Review)
     - [utils](.utils)
 - [Style Guide](./Style-Guide)
