@@ -62,7 +62,7 @@ ApartmentWithLabel = ApartmentWithId & { readonly label: 'APARTMENT' };
 
 ## Status Codes
 
-- 200/201: successful
+- 200/201: success
 - 400/401: error
 
 ## GET requests
