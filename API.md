@@ -102,7 +102,8 @@ ApartmentWithLabel = ApartmentWithId & { readonly label: 'APARTMENT' };
 - Description: to get apartments to display on cards with the number of reviews and the company name. Returns three apartments when the page request parameter is `home`
 - Return type:
 
-```{
+```
+{
       buildingData: Apartment;
       numReviews: number;
       company: string;
