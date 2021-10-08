@@ -10,8 +10,8 @@ ApartmentCards
 ```
 
 #### `ApartmentCard`
--Takes `buildingData`, the number of reviews, and company (optional) as props.
--Renders a single card that displays the data for the apartment, where the name and photos of the apartment come from buildingData, and the photo displayed is either a default photo if no photos are available, or the first photo if photos are available. If the company is passed in as a prop, it also renders the company name on the card. Finally, the card also displays the number of reviews for the apartment.
+- Takes `buildingData`, the number of reviews, and company (optional) as props.
+- Renders a single card that displays the data for the apartment, where the name and photos of the apartment come from buildingData, and the photo displayed is either a default photo if no photos are available, or the first photo if photos are available. If the company is passed in as a prop, it also renders the company name on the card. Finally, the card also displays the number of reviews for the apartment.
 ```
 type Props = {
   buildingData: Apartment;
