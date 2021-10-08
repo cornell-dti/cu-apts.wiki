@@ -7,7 +7,7 @@
     - [FAQ](./FAQ)
     - [FAQHelp](./FAQHelp)
     - [Home](./Home-Component)
-    - [Landlord] (./Landlord)
+    - [Landlord](./Landlord)
     - [Review](./Review)
     - [utils](.utils)
 - [Style Guide](./Style-Guide)
