@@ -27,7 +27,7 @@ type Props = {
 
 ### `ReviewRating`
 - Takes a name, a label, and a function to handle a change to the component as props.
-- Renders a component to leave a review for one feature. The first subcomponent of this component is a `HeartRating` component with a name used to refer to it by its parent (this name is used internally and is not displayed to the user). When the user changes the heart rating, the function that was passed in as a prop to the `HeartRating` component is used to handle the change. The `ReviewRating` component also has a form label subcomponent to display to the user which feature they are reviewing.
+- Renders a component to leave a review for one feature of an apartment. The first subcomponent of this component is a `HeartRating` component with a name used to refer to it by its parent (this name is used internally and is not displayed to the user). When the user changes the heart rating, the function that was passed in as a prop to the `HeartRating` component is used to handle the change. The `ReviewRating` component also has a form label subcomponent to display to the user which feature they are reviewing.
 
 ```
 interface Props {
