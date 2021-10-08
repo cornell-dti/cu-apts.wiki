@@ -95,7 +95,7 @@ Components are organized in the following folders inside [`src/components`](../t
 - [`ApartmentCard`](./ApartmentCard): holds all components associated with the apartment cards that are displayed on the home page. 
 - [`FAQ`](./FAQ): holds all components associated with an FAQ on the FAQ page. 
 - [`Home`](./Home-Component): holds all components associated with the home page.
-- [`Landlord`](./Landlord): holds all components associated with a Landlord on the landlord's page. 
+- [`Landlord`](./Landlord): holds all components associated with a landlord for use on the landlord's page. 
 - [`LeaveReview`](./LeaveReview): holds all components needed to enable leaving a review for a specific landlord.
 - [`PhotoCarousel`](./PhotoCarousel): holds all components associated with the photo carousel for showing landlord property photos.
 - [`Review`](./Review): holds all components associated with landlord/building reviews.
