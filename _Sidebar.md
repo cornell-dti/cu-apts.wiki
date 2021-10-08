@@ -8,6 +8,7 @@
     - [FAQHelp](./FAQHelp)
     - [Home](./Home-Component)
     - [Landlord](./Landlord)
+    - [LeaveReview](./LeaveReview)
     - [Review](./Review)
     - [utils](.utils)
 - [Style Guide](./Style-Guide)
