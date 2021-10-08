@@ -3,6 +3,7 @@
   - [Overall Architecture](./Overall-Architecture)
   - [Backend Architecture](./Backend-Architecture)
   - [Frontend Architecture](./Frontend-Architecture)
+    - [ApartmentCard](./ApartmentCard)
     - [FAQ](./FAQ)
     - [FAQHelp](./FAQHelp)
     - [Home](./Home-Component)
