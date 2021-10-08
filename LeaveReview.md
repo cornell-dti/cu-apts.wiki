@@ -40,7 +40,7 @@ interface Props {
 ### `ReviewModal`
 - Takes a boolean to specify whether the modal is open, a function to be called after closing the modal, a function to set if the modal is open, a landlord ID, a function to be called after successfully leaving a review, and a time to automatically close a toast as props.
 - Takes an overall rating, an address, ratings of type `DetailedRating`, a File array of local photos, and a body message as form data.
-- Renders a review modal with several `ReviewRating` components, one for each feature of the apartment a user can review. The user can also write text as part of the review in a text field rendered in the modal. Upon submission of the review a toast is displayed that indicates the success or failure of the submission.
+- Renders a review modal with several `ReviewRating` components, one for each feature of the apartment a user can review. The user can also write text as part of the review in a text field rendered in the modal, and they can also upload photos by clicking a button in the modal. Upon submission of the review a toast is displayed that indicates the success or failure of the submission.
 
 ```
 interface Props {
