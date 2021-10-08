@@ -1,6 +1,6 @@
 Overview
 -
-`src/components/LeaveReview`  holds all components needed to enable leaving a review for a specific landlord.
+`src/components/LeaveReview`  holds all components needed to enable leaving a review for a specific landlord. It communicates with the Firebase database to get information about landlords, and upload reviews for landlords.
 
 ## Component Hierarchy
 ```
