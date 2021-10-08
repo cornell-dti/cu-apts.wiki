@@ -2,6 +2,7 @@
 - [Design Document](./Design-Document)
   - [Overall Architecture](./Overall-Architecture)
   - [Backend Architecture](./Backend-Architecture)
+    - [API](./API)
   - [Frontend Architecture](./Frontend-Architecture)
     - [ApartmentCard](./ApartmentCard)
     - [FAQ](./FAQ)
