@@ -10,8 +10,8 @@ Landlord
 ```
 
 ### `Header`
-- Takes a `landlord`, the number of review, a function to handle a click on a photo, and the average rating as props.
-- Renders a header displaying landlord information on the landlord's page. The header is only the top part of the landlord's page, with the rest of the page consisting of reviews for the landlord.
+- Takes a `landlord`, the number of reviews, a function to handle a click on a photo, and the average rating as props.
+- Renders a header displaying landlord information on the landlord's page. The header is only the top part of the landlord's page, with the rest of the page consisting of reviews for the landlord. The function to handle a click is activated if a user clicks on the landlord's photo on the page, if the photo for the landlord is not the default photo (meaning that there is at least 1 image that is part of the landlord data retrieved from the Firebase database).
 ```
 type Props = {
   readonly landlord: Landlord;
