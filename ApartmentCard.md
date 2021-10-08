@@ -1,6 +1,6 @@
 Overview
 -
-`src/components/ApartmentCard`: holds all components associated with the apartment cards that are displayed on the home page.
+`src/components/ApartmentCard`: holds all components associated with the apartment cards that are displayed on the home page. The data used to populate the apartment cards is retrieved from the Firebase database.
 
 ## Component Hierarchy
 ```
