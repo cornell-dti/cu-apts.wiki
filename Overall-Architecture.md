@@ -17,19 +17,19 @@ Overview
 
 ## Available Scripts
 
-# Root directory: `cu-apts/`
+##### Root directory: `cu-apts/`
 
 - `yarn start`: runs the backend and frontend together on a local development
 - `rm -rf node_modules & yarn install`: tells yarn to add all necessary dependencies in the project. Good idea to run this if you notice some import errors after pulling new changes from main.
 - `yarn start-prod`: runs the backend and frontend together on a production development
 
-# Backend: `cu-apts/backend/`
+##### Backend: `cu-apts/backend/`
 
 - `yarn start`: starts the server locally by running node on the dev environment (need to run `yarn build` first)
 - `yarn dev`: starts the server locally by running ts-node on the dev environment
 - `yarn prod`: starts the server locally by running ts-node on the prod environment
 
-# Frontend: `cu-apts/frontend/`
+##### Frontend: `cu-apts/frontend/`
 
 - `yarn start`: runs the frontend only on the dev environment
 - `yarn start-prod`: runs the frontend only on the prod environment
