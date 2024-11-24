@@ -9,12 +9,12 @@ To use the DropDown component, import it and provide an array of menu items, eac
 #### Input and Return Types
 Props:
 - `[menuItems]`: An array of objects, each with:
-- `[item]`: A string representing the menu item name.
-- `[callback]`: A function to be called when the item is selected.
-- `[isMobile]` (optional): A boolean indicating if the dropdown is displayed on a mobile device.
-- `[defaultValue]` (optional): A string representing the default selected item.
-- `[className]` (optional): A string for custom CSS class.
-- `[icon]` (optional): A boolean to display an icon.
+    - `[item]`: A string representing the menu item name.
+    - `[callback]`: A function to be called when the item is selected.
+- `[isMobile]` (optional): A boolean indicating if the dropdown is displayed on a mobile device. This is used to inform the component if it should be rendered in a mobile or desktop state.
+- `[defaultValue]` (optional): A string representing the default selected item. It must be a value in menuItems. If it is not provided, the first menuItem is the default.
+- `[className]` (optional): A string for custom CSS class. This is normally used to add your own custom styling to the component.
+- `[icon]` (optional): If true, a dropdown arrow will be displayed. If false, no icon is shown.
 
 #### Example Usage
 ```typescript
@@ -25,7 +25,7 @@ const menuItems = [
 ];
 
 function App() {
-  return <DropDown menuItems={menuItems} />;
+  return <DropDown menuItems={menuItems} defaultValue={'Rating'} icon={true}/>;
 }
 ```
 
