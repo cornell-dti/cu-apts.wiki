@@ -13,5 +13,5 @@
     - [PhotoCarousel](./PhotoCarousel)
     - [Review](./Review)
     - [utils](.utils)
-        - [DropDown](.DropDown)
+        - [DropDown](./DropDown)
 - [Style Guide](./Style-Guide)
