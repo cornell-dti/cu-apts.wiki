@@ -5,6 +5,8 @@
     - [API](./API)
   - [Frontend Architecture](./Frontend-Architecture)
     - [ApartmentCard](./ApartmentCard)
+    - [MapInfo](./MapInfo)
+    - [MapModal](./MapModal)
     - [FAQ](./FAQ)
     - [FAQHelp](./FAQHelp)
     - [Home](./Home-Component)
