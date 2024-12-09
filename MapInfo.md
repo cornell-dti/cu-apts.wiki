@@ -6,16 +6,18 @@ The MapInfo component displays an interactive Google Map showing an apartment's 
 
 ```typescript
 type BaseProps = {
-readonly address: string | null;
-readonly latitude?: number;
-readonly longitude?: number;
-readonly travelTimes?: LocationTravelTimes;
-isMobile: boolean;
+  readonly address: string | null;
+  readonly latitude?: number;
+  readonly longitude?: number;
+  readonly travelTimes?: LocationTravelTimes;
+  isMobile: boolean;
 };
+
 type MapInfoProps = BaseProps & {
-handleClick: () => void;
-mapToggle: boolean;
-};```
+  handleClick: () => void;
+  mapToggle: boolean;
+};
+```
 
 
 #### Features
@@ -30,19 +32,19 @@ mapToggle: boolean;
 ```typescript
 function ApartmentPage() {
 return (
-<MapInfo
-address="123 College Ave"
-latitude={42.4445}
-longitude={-76.4836}
-travelTimes={{
-engQuadWalking: 10,
-hoPlazaWalking: 15,
-agQuadWalking: 20
-}}
-handleClick={() => setExpandedMap(true)}
-mapToggle={false}
-isMobile={false}
-/>
+  <MapInfo
+    address="123 College Ave"
+    latitude={42.4445}
+    longitude={-76.4836}
+    travelTimes={{
+      engQuadWalking: 10,
+      hoPlazaWalking: 15,
+      agQuadWalking: 20
+    }}
+    handleClick={() => setExpandedMap(true)}
+    mapToggle={false}
+    isMobile={false}
+  />
 );
 }
 ```
