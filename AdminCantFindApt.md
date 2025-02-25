@@ -9,7 +9,7 @@ The AdminCantFindApt component displays apartment submission details from users 
 Use this component in administrative interfaces to review and manage user-submitted apartment reports. The component handles photo display and status management for these submissions.
 
 #### Props Interface
-```
+```typescript
 type Props = {
   /** The ID of the pending building report */
   readonly pending_building_id: string;
@@ -29,18 +29,7 @@ type Props = {
 ```
 
 ### Example Usage
-
-
-#### Features
-
-- Displays apartment name and address
-- Shows formatted submission date and time
-- Renders interactive photo gallery with carousel support
-- Provides administrative action buttons (Delete and Done)
-- Supports status management with authentication
-
-### Expected Behavior
-```
+```typescript
 function AdminPage() {
   return (
     <AdminCantFindApt
@@ -55,6 +44,16 @@ function AdminPage() {
   );
 }
 ```
+
+#### Features
+
+- Displays apartment name and address
+- Shows formatted submission date and time
+- Renders interactive photo gallery with carousel support
+- Provides administrative action buttons (Delete and Done)
+- Supports status management with authentication
+
+### Expected Behavior
 
 #### Data Display
 - Formats date to locale string with date and time
