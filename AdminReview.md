@@ -95,6 +95,6 @@ The component uses Material-UI for styling and layout, with custom styling appli
 
 #### Runtime Analysis
 * Component initialization: O(1)
-* Data fetching: O(1) - Single API call each for apartment and landlord
+* Data fetching: O(n) - One API call for each review
 * Photo rendering: O(n) where n is number of photos
 * Status updates: O(1)
